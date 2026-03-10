@@ -1,0 +1,54 @@
+/* 1. Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f172a; /* Deep navy background */
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* 2. Container Styling */
+.page-wrapper {
+    width: 90%;
+    max-width: 700px;
+}
+
+.content-card {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+/* 3. Image Styling */
+.main-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover; /* Keeps image from stretching */
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #0f0f0f;
+}
+
+/* 4. Text Styling */
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    letter-spacing: -0.025em;
+        color: #151616;
+}
+
+.description {
+    line-height: 1.7;
+    color: #000000;
+    font-size: 1.1rem;
+}
